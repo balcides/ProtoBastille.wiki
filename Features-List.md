@@ -1,4 +1,4 @@
-![](http://monarchgames.net/bastille/elf_chick_logo2.jpg)
+![](http://monarchgames.net/bastille/DarkClassicBackground.png)
 Here's the list of TODO's for our proto
 
 # MVP CORE MECHANICS
