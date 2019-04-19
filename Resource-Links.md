@@ -10,7 +10,7 @@ These might be useful later or in the long run...
 [Random Dungeon Generation Tutorial](https://www.youtube.com/watch?v=qAf9axsyijY&t=8s)
 
 ### Inspiration
-[Schiller's Instagram Art NSFW](https://www.instagram.com/schillermanila/)
+[Schiller's Instagram Art](https://www.instagram.com/schillermanila/)
 
 ### Everything Else
 [Free Cheap Indie Game Dev Links (GameDev.TV)](https://community.gamedev.tv/t/wiki-free-cheap-indie-gamedev-resources/1948)<br>
