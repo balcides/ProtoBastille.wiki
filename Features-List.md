@@ -23,7 +23,7 @@ Here's the list of TODO's for our proto
 * Treasure open
 * Loot/Item Pickup
 
-#PHASE 2
+# PHASE 2
 * Player weapons switch
 * Player spell cast
 * Player use/switch inventory
